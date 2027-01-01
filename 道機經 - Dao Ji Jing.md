@@ -5485,19 +5485,19 @@ Social innovators apply strategic timing through:
 - Developing synchronization between different change efforts
 
 ```
-水生土訣 - Water Generates Earth Formula
+水生木訣 - Water Generates Wood Formula
 
-水之天時 生土之安
-流動有序 故能安定
-應變無常 故能統合
-虛靜明覺 故能厚載
-水盡其性 土得其真
+水之天時 生木之長
+流動有序 故能條達
+應變無常 故能更新
+虛靜明覺 故能深根
+水盡其性 木得其養
 
-Water's heavenly timing generates Earth's stability
-Flowing with order, thus able to stabilize
-Responding to change without constancy, thus able to integrate
-Empty, still, clear, and aware, thus able to support heavily
-When Water fulfills its nature, Earth attains its truth
+Water's heavenly timing generates Wood's growth
+Flowing with order, thus able to extend
+Responding to change without constancy, thus able to renew
+Empty, still, clear, and aware, thus able to root deeply
+When Water fulfills its nature, Wood receives its nourishment
 ```
 
 ---
@@ -7513,19 +7513,19 @@ Social leaders apply unobstructed integration through:
 - Cultivating "unity in diversity" rather than forced uniformity
 
 ```
-水生土訣 - Water Generates Earth Formula
+水生木訣 - Water Generates Wood Formula
 
-水之融通 生土之合
-海納百川 故能厚載
-通達無礙 故能包容
-和而不同 故能統合
-水盡其性 土得其真
+水之融通 生木之長
+海納百川 故能滋養
+通達無礙 故能條達
+和而不同 故能成林
+水盡其性 木得其養
 
-Water's unobstructed integration generates Earth's unity
-Receiving a hundred rivers, thus able to support heavily
-Penetrating without obstruction, thus able to embrace
-Harmonious yet distinct, thus able to integrate
-When Water fulfills its nature, Earth attains its truth
+Water's unobstructed integration generates Wood's growth
+Receiving a hundred rivers, thus able to nourish
+Penetrating without obstruction, thus able to extend
+Harmonious yet distinct, thus able to become a forest
+When Water fulfills its nature, Wood receives its nourishment
 ```
 
 ---
@@ -14639,11 +14639,11 @@ Strategic application involves:
 ```
 相侮之道 - The Way of Insult
 
-木侮金 火侮水 土侮火 金侮土 水侮木
+木侮金 金侮火 火侮水 水侮土 土侮木
 反向之力 逆行之害 防微杜漸
 此謂相侮 五機之防
 
-Wood insults Metal, Fire insults Water, Earth insults Fire, Metal insults Earth, Water insults Wood
+Wood insults Metal, Metal insults Fire, Fire insults Water, Water insults Earth, Earth insults Wood
 Force of reversal, harm of contrary movement, preventing the subtle to block the gradual
 This is called insult, the prevention of the five mechanisms
 ```
@@ -14651,10 +14651,10 @@ This is called insult, the prevention of the five mechanisms
 The insulting relationship represents potential imbalances that must be prevented:
 
 - **Wood → Metal**: Excessive growth overwhelming discernment
+- **Metal → Fire**: Harsh discernment stifling transformation
 - **Fire → Water**: Uncontrolled transformation evaporating adaptability
-- **Earth → Fire**: Rigid stability smothering transformation
-- **Metal → Earth**: Harsh discernment cutting into integration
-- **Water → Wood**: Directionless flow washing away growth
+- **Water → Earth**: Directionless flow washing away integration
+- **Earth → Wood**: Rigid stability smothering growth
 
 Strategic application involves:
 - Recognizing warning signs of systemic imbalance
@@ -15376,13 +15376,13 @@ This is the Dao mind, flowing water without hindrance
 #### 洛書九宮與八卦運機圖
 ```
 ☰ 乾 Heaven 6
-☷ 坤 Earth 8
+☷ 坤 Earth 2
 ☲ 離 Fire   9
 ☵ 坎 Water  1
 ☴ 巽 Wind   4
-☶ 艮 Mountain 7
+☶ 艮 Mountain 8
 ☳ 震 Thunder 3
-☱ 兌 Lake   2
+☱ 兌 Lake   7
    中宮 Center 5
 
 洛書九宮，數運八卦。
@@ -15408,6 +15408,11 @@ One who knows this, a hundred mechanisms become clear.
 四正定位，四隅運奇。
 八卦合一，萬機歸元。
 
+Qian, three unbroken; Kun, six broken;
+Zhen, a bowl facing up; Gen, a bowl turned over;
+Li, empty in the middle; Kan, full in the middle;
+Dui, open at the top; Xun, broken at the bottom.
+
 Qian is head, Kun is base;
 Four cardinal fix position, four corners move the extraordinary.
 Eight trigrams as one, myriad mechanisms return to the origin.
@@ -15424,7 +15429,7 @@ Eight trigrams as one, myriad mechanisms return to the origin.
 
 七星連珠，虛中有實。
 樞為機，璣為心，權為衡，衡為準。
-陽在北，陰隱形，七機互發，鬥柄所指，變化無窮。
+陽在北，陰隱形，七機互發，斗柄所指，變化無窮。
 
 Seven stars aligned, substance within emptiness.
 Pivot is the mechanism, star is the heart, balance is the measure, standard is the norm.

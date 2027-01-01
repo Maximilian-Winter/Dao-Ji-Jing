@@ -2847,11 +2847,11 @@ Strategic application involves:
 ```
 相侮之道 - The Way of Insult
 
-木侮金 火侮水 土侮火 金侮土 水侮木
+木侮金 金侮火 火侮水 水侮土 土侮木
 反向之力 逆行之害 防微杜漸
 此謂相侮 五機之防
 
-Wood insults Metal, Fire insults Water, Earth insults Fire, Metal insults Earth, Water insults Wood
+Wood insults Metal, Metal insults Fire, Fire insults Water, Water insults Earth, Earth insults Wood
 Force of reversal, harm of contrary movement, preventing the subtle to block the gradual
 This is called insult, the prevention of the five mechanisms
 ```
@@ -2859,10 +2859,10 @@ This is called insult, the prevention of the five mechanisms
 The insulting relationship represents potential imbalances that must be prevented:
 
 - **Wood → Metal**: Excessive growth overwhelming discernment
+- **Metal → Fire**: Harsh discernment stifling transformation
 - **Fire → Water**: Uncontrolled transformation evaporating adaptability
-- **Earth → Fire**: Rigid stability smothering transformation
-- **Metal → Earth**: Harsh discernment cutting into integration
-- **Water → Wood**: Directionless flow washing away growth
+- **Water → Earth**: Directionless flow washing away integration
+- **Earth → Wood**: Rigid stability smothering growth
 
 Strategic application involves:
 - Recognizing warning signs of systemic imbalance
