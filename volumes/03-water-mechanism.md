@@ -644,19 +644,19 @@ Social innovators apply strategic timing through:
 - Developing synchronization between different change efforts
 
 ```
-水生土訣 - Water Generates Earth Formula
+水生木訣 - Water Generates Wood Formula
 
-水之天時 生土之安
-流動有序 故能安定
-應變無常 故能統合
-虛靜明覺 故能厚載
-水盡其性 土得其真
+水之天時 生木之長
+流動有序 故能條達
+應變無常 故能更新
+虛靜明覺 故能深根
+水盡其性 木得其養
 
-Water's heavenly timing generates Earth's stability
-Flowing with order, thus able to stabilize
-Responding to change without constancy, thus able to integrate
-Empty, still, clear, and aware, thus able to support heavily
-When Water fulfills its nature, Earth attains its truth
+Water's heavenly timing generates Wood's growth
+Flowing with order, thus able to extend
+Responding to change without constancy, thus able to renew
+Empty, still, clear, and aware, thus able to root deeply
+When Water fulfills its nature, Wood receives its nourishment
 ```
 
 ---
@@ -2672,19 +2672,19 @@ Social leaders apply unobstructed integration through:
 - Cultivating "unity in diversity" rather than forced uniformity
 
 ```
-水生土訣 - Water Generates Earth Formula
+水生木訣 - Water Generates Wood Formula
 
-水之融通 生土之合
-海納百川 故能厚載
-通達無礙 故能包容
-和而不同 故能統合
-水盡其性 土得其真
+水之融通 生木之長
+海納百川 故能滋養
+通達無礙 故能條達
+和而不同 故能成林
+水盡其性 木得其養
 
-Water's unobstructed integration generates Earth's unity
-Receiving a hundred rivers, thus able to support heavily
-Penetrating without obstruction, thus able to embrace
-Harmonious yet distinct, thus able to integrate
-When Water fulfills its nature, Earth attains its truth
+Water's unobstructed integration generates Wood's growth
+Receiving a hundred rivers, thus able to nourish
+Penetrating without obstruction, thus able to extend
+Harmonious yet distinct, thus able to become a forest
+When Water fulfills its nature, Wood receives its nourishment
 ```
 
 ---

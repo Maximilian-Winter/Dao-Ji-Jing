@@ -5,13 +5,13 @@
 #### 洛書九宮與八卦運機圖
 ```
 ☰ 乾 Heaven 6
-☷ 坤 Earth 8
+☷ 坤 Earth 2
 ☲ 離 Fire   9
 ☵ 坎 Water  1
 ☴ 巽 Wind   4
-☶ 艮 Mountain 7
+☶ 艮 Mountain 8
 ☳ 震 Thunder 3
-☱ 兌 Lake   2
+☱ 兌 Lake   7
    中宮 Center 5
 
 洛書九宮，數運八卦。
@@ -37,6 +37,11 @@ One who knows this, a hundred mechanisms become clear.
 四正定位，四隅運奇。
 八卦合一，萬機歸元。
 
+Qian, three unbroken; Kun, six broken;
+Zhen, a bowl facing up; Gen, a bowl turned over;
+Li, empty in the middle; Kan, full in the middle;
+Dui, open at the top; Xun, broken at the bottom.
+
 Qian is head, Kun is base;
 Four cardinal fix position, four corners move the extraordinary.
 Eight trigrams as one, myriad mechanisms return to the origin.
@@ -53,7 +58,7 @@ Eight trigrams as one, myriad mechanisms return to the origin.
 
 七星連珠，虛中有實。
 樞為機，璣為心，權為衡，衡為準。
-陽在北，陰隱形，七機互發，鬥柄所指，變化無窮。
+陽在北，陰隱形，七機互發，斗柄所指，變化無窮。
 
 Seven stars aligned, substance within emptiness.
 Pivot is the mechanism, star is the heart, balance is the measure, standard is the norm.
