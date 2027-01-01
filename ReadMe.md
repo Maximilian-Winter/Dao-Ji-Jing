@@ -20,6 +20,14 @@ This work explores the **Five Mechanisms** (五機) corresponding to the Five El
 
 ---
 
+## 📖 Editions
+
+- **[Complete text](%E9%81%93%E6%A9%9F%E7%B6%93%20-%20Dao%20Ji%20Jing.md)** - All five volumes with commentary and appendices
+- **[Split edition](volumes/README.md)** - The complete text, one file per volume
+- **[81 Verses](%E9%81%93%E6%A9%9F%E7%B6%93%20-%2081%20Verses.md)** - A slim selection of the verses only, Chinese with English
+
+---
+
 ## 🎯 What You'll Find Here
 
 ### Strategic Wisdom for Modern Times

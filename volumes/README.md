@@ -10,4 +10,4 @@ These files partition the complete [道機經 - Dao Ji Jing.md](../%E9%81%93%E6%
 - [Volume Five: Earth Mechanism](05-earth-mechanism.md)
 - [Appendices and Closing Seal](06-appendices.md)
 
-The complete source document remains available at the repository root. The five volume files contain only their respective elemental volumes. Concatenating files `00` through `06` in filename order reproduces the complete 15,536-line source document without alteration.
+The complete source document remains available at the repository root. The five volume files contain only their respective elemental volumes. Concatenating files `00` through `06` in filename order reproduces the complete 15,541-line source document without alteration.
